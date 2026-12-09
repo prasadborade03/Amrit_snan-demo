@@ -1,0 +1,21 @@
+{
+    "name": "Snan.Debug",
+    "rootNamespace": "Snan.Debug",
+    "references": [
+        "Snan.Core",
+        "Snan.Platform",
+        "Snan.Settings",
+        "Snan.Ritual",
+        "Snan.Water",
+        "Unity.InputSystem"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

@@ -1,0 +1,25 @@
+{
+    "name": "Snan.Interaction",
+    "rootNamespace": "Snan.Interaction",
+    "references": [
+        "Snan.Core",
+        "Snan.Input",
+        "Snan.Localization",
+        "Unity.XR.Interaction.Toolkit"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [
+        {
+            "name": "com.unity.xr.interaction.toolkit",
+            "expression": "3.0.0",
+            "define": "SNAN_XR"
+        }
+    ],
+    "noEngineReferences": false
+}

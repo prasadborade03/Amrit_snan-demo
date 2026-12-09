@@ -1,0 +1,25 @@
+{
+    "name": "Snan.Water",
+    "rootNamespace": "Snan.Water",
+    "references": [
+        "Snan.Core",
+        "Snan.Audio",
+        "Unity.RenderPipelines.Core.Runtime",
+        "Unity.RenderPipelines.Universal.Runtime"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [
+        {
+            "name": "com.unity.xr.interaction.toolkit",
+            "expression": "3.0.0",
+            "define": "SNAN_XR"
+        }
+    ],
+    "noEngineReferences": false
+}

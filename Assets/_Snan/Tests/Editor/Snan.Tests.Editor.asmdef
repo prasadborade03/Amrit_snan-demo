@@ -1,0 +1,49 @@
+{
+    "name": "Snan.Tests.Editor",
+    "rootNamespace": "Snan.Tests.Editor",
+    "references": [
+        "UnityEngine.TestRunner",
+        "UnityEditor.TestRunner",
+        "Snan.Core",
+        "Snan.Platform",
+        "Snan.Localization",
+        "Snan.Settings",
+        "Snan.Input",
+        "Snan.Interaction",
+        "Snan.Water",
+        "Snan.Audio",
+        "Snan.Haptics",
+        "Snan.Player",
+        "Snan.UI",
+        "Snan.Ritual",
+        "Snan.Atmosphere",
+        "Snan.NPC",
+        "UnityEngine.UI",
+        "Unity.InputSystem",
+        "Unity.TextMeshPro",
+        "Unity.Splines",
+        "Unity.XR.Interaction.Toolkit",
+        "Unity.XR.CoreUtils"
+    ],
+    "includePlatforms": [
+        "Editor"
+    ],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": true,
+    "precompiledReferences": [
+        "nunit.framework.dll"
+    ],
+    "autoReferenced": false,
+    "defineConstraints": [
+        "UNITY_INCLUDE_TESTS"
+    ],
+    "versionDefines": [
+        {
+            "name": "com.unity.xr.interaction.toolkit",
+            "expression": "3.0.0",
+            "define": "SNAN_XR"
+        }
+    ],
+    "noEngineReferences": false
+}

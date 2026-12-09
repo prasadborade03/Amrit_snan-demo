@@ -1,0 +1,47 @@
+{
+    "name": "Snan.Editor",
+    "rootNamespace": "Snan.Editor",
+    "references": [
+        "Snan.Core",
+        "Snan.Platform",
+        "Snan.Input",
+        "Snan.Player",
+        "Snan.Interaction",
+        "Snan.Localization",
+        "Snan.Settings",
+        "Snan.Ritual",
+        "Snan.Water",
+        "Snan.Audio",
+        "Snan.Haptics",
+        "Snan.UI",
+        "Snan.Atmosphere",
+        "Snan.NPC",
+        "Unity.InputSystem",
+        "UnityEngine.UI",
+        "Unity.Splines",
+        "Unity.RenderPipelines.Core.Runtime",
+        "Unity.RenderPipelines.Universal.Runtime",
+        "Unity.RenderPipelines.Universal.Editor",
+        "Unity.TextMeshPro",
+        "Unity.TextMeshPro.Editor",
+        "Unity.XR.Interaction.Toolkit",
+        "Unity.XR.CoreUtils"
+    ],
+    "includePlatforms": [
+        "Editor"
+    ],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [
+        {
+            "name": "com.unity.xr.interaction.toolkit",
+            "expression": "3.0.0",
+            "define": "SNAN_XR"
+        }
+    ],
+    "noEngineReferences": false
+}

@@ -1,0 +1,33 @@
+{
+    "name": "Snan.Player",
+    "rootNamespace": "Snan.Player",
+    "references": [
+        "Snan.Core",
+        "Snan.Platform",
+        "Snan.Input",
+        "Snan.Settings",
+        "Snan.Water",
+        "Snan.Audio",
+        "Snan.Haptics",
+        "Snan.Interaction",
+        "Unity.InputSystem",
+        "Unity.XR.Interaction.Toolkit",
+        "Unity.XR.CoreUtils",
+        "Unity.Cinemachine"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [
+        {
+            "name": "com.unity.xr.interaction.toolkit",
+            "expression": "3.0.0",
+            "define": "SNAN_XR"
+        }
+    ],
+    "noEngineReferences": false
+}

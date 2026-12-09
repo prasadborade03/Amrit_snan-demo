@@ -1,0 +1,37 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d42a2c94194728e4d8635fa72a48de6d, type: 3}
+  m_Name: Step_10_exit
+  m_EditorClassIdentifier: Snan.Ritual::Snan.Ritual.RitualStepSO
+  id: exit
+  titleKey: step.exit.title
+  instructionKey: step.exit.instr
+  subtitleKey: vo.exit
+  anchorId: 
+  completion: 7
+  holdSeconds: 0
+  duration: 3
+  optional: 0
+  xrGesture: Walk calmly back up ghat steps
+  voByLanguage: {fileID: 0}
+  voClipsByLanguage:
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  autoPlayChimeCue: temple_bell
+  mantraId: 
+  mantraClip: {fileID: 0}
+  mantraDevanagari: 
+  mantraTransliteration: 
+  mantraMeaningKey: mantra.snan.meaning
+  dawnTarget: 1
+  dawnTransitionSeconds: 4

@@ -1,0 +1,23 @@
+{
+    "name": "Snan.Ritual",
+    "rootNamespace": "Snan.Ritual",
+    "references": [
+        "Snan.Core",
+        "Snan.Input",
+        "Snan.Interaction",
+        "Snan.Water",
+        "Snan.Audio",
+        "Snan.Haptics",
+        "Snan.Localization",
+        "Snan.Settings"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [],
+    "noEngineReferences": false
+}

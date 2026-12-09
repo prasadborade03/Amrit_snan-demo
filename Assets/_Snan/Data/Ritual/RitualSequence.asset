@@ -1,0 +1,28 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 24d129b4c2801914894000803ee6bf0e, type: 3}
+  m_Name: RitualSequence
+  m_EditorClassIdentifier: Snan.Ritual::Snan.Ritual.RitualSequenceSO
+  steps:
+  - {fileID: 11400000, guid: 31df8d50a577a634fb2032d73b454b79, type: 2}
+  - {fileID: 11400000, guid: 2bbf099aee51b70469a6689b79bfa486, type: 2}
+  - {fileID: 11400000, guid: 94dfd8b653d44a8428320238bd17af85, type: 2}
+  - {fileID: 11400000, guid: 5d481823dcbab6a4c9a7fde5f474680c, type: 2}
+  - {fileID: 11400000, guid: ab4b94cd07f18534c964f5eb152949b9, type: 2}
+  - {fileID: 11400000, guid: 74ecd3f652fe2b4499af5a3f352ae30e, type: 2}
+  - {fileID: 11400000, guid: eb1a6c0e14756e94383963d774efc3fe, type: 2}
+  - {fileID: 11400000, guid: 3f05b3beaa239a1469d5bad7050fc12b, type: 2}
+  - {fileID: 11400000, guid: ba2787d11fc35b64fb2e057bc16b7852, type: 2}
+  - {fileID: 11400000, guid: 5070c0fe62e061947bb84a803431e31d, type: 2}
+  closingCueId: temple_bell
+  closingSubtitleKey: vo.dips_complete
+  closingChantClip: {fileID: 0}

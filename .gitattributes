@@ -1,0 +1,52 @@
+# Auto detect text files and keep LF line endings consistent across Unity/Windows/macOS/Linux
+* text=auto eol=lf
+
+# Code & text files
+*.cs text eol=lf diff=csharp
+*.asmdef text eol=lf
+*.asmref text eol=lf
+*.shader text eol=lf
+*.cginc text eol=lf
+*.hlsl text eol=lf
+*.shadergraph text eol=lf
+*.jslib text eol=lf
+*.json text eol=lf
+*.md text eol=lf
+*.txt text eol=lf
+*.py text eol=lf
+.gitignore text eol=lf
+.gitattributes text eol=lf
+.vsconfig text eol=lf
+
+# Unity YAML assets (Force Text serialization)
+*.unity text eol=lf
+*.prefab text eol=lf
+*.mat text eol=lf
+*.asset text eol=lf
+*.meta text eol=lf
+*.lighting text eol=lf
+*.mixer text eol=lf
+*.inputactions text eol=lf
+*.wlt text eol=lf
+
+# Binary assets (do not alter line endings)
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.exr binary
+*.tga binary
+*.tif binary
+*.tiff binary
+*.psd binary
+*.fbx binary
+*.blend binary
+*.wav binary
+*.mp3 binary
+*.ogg binary
+*.ttf binary
+*.otf binary
+*.pdf binary
+*.exe binary
+*.dll binary
+*.so binary
+*.winmd binary

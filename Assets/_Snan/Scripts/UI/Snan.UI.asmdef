@@ -1,0 +1,31 @@
+{
+    "name": "Snan.UI",
+    "rootNamespace": "Snan.UI",
+    "references": [
+        "Snan.Core",
+        "Snan.Platform",
+        "Snan.Input",
+        "Snan.Localization",
+        "Snan.Settings",
+        "Snan.Ritual",
+        "UnityEngine.UI",
+        "Unity.TextMeshPro",
+        "Unity.InputSystem",
+        "Unity.XR.Interaction.Toolkit"
+    ],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [],
+    "versionDefines": [
+        {
+            "name": "com.unity.xr.interaction.toolkit",
+            "expression": "3.0.0",
+            "define": "SNAN_XR"
+        }
+    ],
+    "noEngineReferences": false
+}

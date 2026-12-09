@@ -1,0 +1,44 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: d42a2c94194728e4d8635fa72a48de6d, type: 3}
+  m_Name: Step_06_mantra
+  m_EditorClassIdentifier: Snan.Ritual::Snan.Ritual.RitualStepSO
+  id: mantra
+  titleKey: step.mantra.title
+  instructionKey: step.mantra.instr
+  subtitleKey: vo.mantra
+  anchorId: 
+  completion: 4
+  holdSeconds: 0
+  duration: 8
+  optional: 0
+  xrGesture: Listen / Skip with Trigger
+  voByLanguage: {fileID: 0}
+  voClipsByLanguage:
+  - {fileID: 0}
+  - {fileID: 0}
+  - {fileID: 0}
+  autoPlayChimeCue: 
+  mantraId: snan
+  mantraClip: {fileID: 8300000, guid: f9f1ba02014f78e45b9527cfb16ce69c, type: 3}
+  mantraDevanagari: "\u0917\u0919\u094D\u0917\u0947 \u091A \u092F\u092E\u0941\u0928\u0947
+    \u091A\u0948\u0935 \u0917\u094B\u0926\u093E\u0935\u0930\u093F \u0938\u0930\u0938\u094D\u0935\u0924\u093F
+    \u0964 \u0928\u0930\u094D\u092E\u0926\u0947 \u0938\u093F\u0928\u094D\u0927\u0941
+    \u0915\u093E\u0935\u0947\u0930\u093F \u091C\u0932\u0947\u093D\u0938\u094D\u092E\u093F\u0928\u094D
+    \u0938\u0928\u094D\u0928\u093F\u0927\u093F\u0902 \u0915\u0941\u0930\u0941 \u0965"
+  mantraTransliteration: 'Gange cha Yamune chaiva Godavari Sarasvati,
+
+    Narmade
+    Sindhu Kaveri jale ''smin sannidhim kuru'
+  mantraMeaningKey: mantra.snan.meaning
+  dawnTarget: 0.58
+  dawnTransitionSeconds: 4
