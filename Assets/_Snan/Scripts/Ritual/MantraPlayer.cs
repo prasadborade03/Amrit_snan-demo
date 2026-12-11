@@ -31,6 +31,7 @@ namespace Snan.Ritual
 
         /// <inheritdoc />
         public bool IsMusicPlaying => mantraMusicSource != null && mantraMusicSource.isPlaying;
+        public bool LoopMusic { get; set; }
 
         /// <inheritdoc />
         public bool HasClip => defaultMantraClip != null || (_activeStep != null && _activeStep.MantraClip != null);
@@ -264,7 +265,7 @@ namespace Snan.Ritual
             }
 
             mantraMusicSource.clip = clip;
-            mantraMusicSource.loop = false;
+            mantraMusicSource.loop = LoopMusic;
             ApplySourceVolume();
             mantraMusicSource.Play();
             _musicPaused = false;
@@ -283,7 +284,7 @@ namespace Snan.Ritual
 
             mantraMusicSource.playOnAwake = false;
             mantraMusicSource.spatialBlend = 0f;
-            mantraMusicSource.loop = false;
+            mantraMusicSource.loop = LoopMusic;
 
             if (Services.TryGet(out IAudioService svc) && svc is AudioService audioService && audioService.MusicGroup != null)
             {

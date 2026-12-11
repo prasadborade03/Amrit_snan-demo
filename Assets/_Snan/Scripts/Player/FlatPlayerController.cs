@@ -68,6 +68,7 @@ namespace Snan.Player
         /// Gets the camera pivot transform (used by interaction probing and Phase 5 dip sequences).
         /// </summary>
         public Transform CameraRoot => cameraRoot;
+        public bool KeepCursorVisible { get; set; }
 
         /// <summary>
         /// Gets the active flat-screen <see cref="Camera"/>.
@@ -185,7 +186,7 @@ namespace Snan.Player
                 _inGameplayState = IsGameplayState(stateMachine.Current);
             }
 
-            if (lockCursorOnStart && _inGameplayState && !_isPaused && _inputRouter != null)
+            if (lockCursorOnStart && !KeepCursorVisible && _inGameplayState && !_isPaused && _inputRouter != null)
             {
                 _inputRouter.SetGameplayInputEnabled(true);
                 _inputRouter.SetCursorLockRequested(true);
@@ -205,7 +206,7 @@ namespace Snan.Player
                 return;
             }
 
-            if (Keyboard.current != null && Keyboard.current.tabKey.wasPressedThisFrame && _inGameplayState)
+            if (!KeepCursorVisible && Keyboard.current != null && Keyboard.current.tabKey.wasPressedThisFrame && _inGameplayState)
             {
                 bool shouldLock = !_inputRouter.IsGameplayCursorLocked;
                 if (shouldLock && _isPaused && Services.TryGet(out ExperienceStateMachine sm))
@@ -255,7 +256,10 @@ namespace Snan.Player
                 ? _concreteInputRouter.IsLookFromPointer
                 : _inputRouter.CurrentScheme == InputScheme.KeyboardMouse;
 
-            if (fromPointer && !_inputRouter.IsGameplayCursorLocked)
+            bool lookWithMouse = KeepCursorVisible
+                ? Mouse.current != null && Mouse.current.rightButton.isPressed
+                : _inputRouter.IsGameplayCursorLocked;
+            if (fromPointer && !lookWithMouse)
             {
                 return;
             }

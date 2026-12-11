@@ -173,6 +173,12 @@ namespace Snan.UI
             }
 
             Sprite loaded = Resources.Load<Sprite>(resourcePath);
+            if (loaded == null)
+            {
+                Texture2D texture = Resources.Load<Texture2D>(resourcePath);
+                if (texture != null)
+                    loaded = Sprite.Create(texture, new Rect(0, 0, texture.width, texture.height), new Vector2(.5f, .5f));
+            }
             if (loaded != null)
             {
                 SpriteCache[resourcePath] = loaded;

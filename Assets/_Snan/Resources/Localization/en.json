@@ -145,5 +145,14 @@
   "vo.arghya": "Om Suryaya Namah — offer water toward the rising eastern sun.",
   "vo.deepdaan": "Offer a lit diya upon the flowing river, or press Space to continue.",
   "vo.exit": "Ascend the ghat steps calmly as morning light fills Panchavati.",
-  "legal.disclaimer": "This is an educational and cultural demo. It is not an official Kumbh Mela product."
+  "legal.disclaimer": "This is an educational and cultural demo. It is not an official Kumbh Mela product.",
+  "snan.water": "Walk down the ghat steps into the water.",
+  "snan.dipVr": "Lower your head into the water and rise for one dip.",
+  "snan.dipFlat": "Press F in deep water to dip.",
+  "snan.table": "Take a diya from the table whenever you like.",
+  "snan.grabVr": "Squeeze and hold the grip beside a diya.",
+  "snan.grabFlat": "Press E beside a diya to pick it up.",
+  "snan.dropVr": "Release the grip above the water.",
+  "snan.dropFlat": "Press E to place the diya on the water.",
+  "snan.carry": "Carry the diya to the water.", "snan.offered": "Diya offered. Keep exploring, take another diya, or dip again.", "snan.deeper": "Move into slightly deeper water to dip.", "snan.mantra_details": "About the Snan mantra\n\nThe verse calls on seven sacred rivers: Ganga, Yamuna, Godavari, Saraswati, Narmada, Sindhu and Kaveri. Its closing line asks them to be present in this water.\n\nReciting the mantra is a way to remember these rivers while bathing. You can read it, listen to it, or continue exploring. Use the music note to turn the recording on or off.", "snan.controls.desktop": "WASD move | Hold right mouse to look\nShift sprint | C crouch | Esc pause\nF dip | E take or place a diya\nF2 map | F3 teleport | G return to ghat in deep water"
 }

@@ -77,7 +77,9 @@ namespace Snan.UI
                     break;
                 default:
                     schemeTitleText?.SetKey("controls.scheme.kbm");
-                    schemeBodyText?.SetKey("controls.body.kbm");
+                    bool visibleCursor = Services.TryGet(out IUIService service) &&
+                        service is UIManager manager && manager.KeepDesktopCursorVisible;
+                    schemeBodyText?.SetKey(visibleCursor ? "snan.controls.desktop" : "controls.body.kbm");
                     break;
             }
         }

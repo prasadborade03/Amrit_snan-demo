@@ -22,6 +22,7 @@ namespace Snan.Ritual
         [SerializeField] private DeepdaanStep deepdaanStep;
         [SerializeField] private bool autoStartOnGameplayEnter = true;
         [SerializeField] private bool waitForGameplayMenu;
+        [SerializeField] private bool openEndedDips;
 
         private readonly Dictionary<string, RitualAnchor> _anchorsById = new Dictionary<string, RitualAnchor>(12, StringComparer.OrdinalIgnoreCase);
         private DipCounter _dipCounter;
@@ -237,7 +238,7 @@ namespace Snan.Ritual
         /// <inheritdoc />
         public void SkipCurrentStep()
         {
-            if (!_isRunning || CurrentStep == null)
+            if (openEndedDips || !_isRunning || CurrentStep == null)
             {
                 return;
             }
@@ -277,7 +278,7 @@ namespace Snan.Ritual
 
         private void Update()
         {
-            if (!_isRunning || _isPaused || CurrentStep == null)
+            if (openEndedDips || !_isRunning || _isPaused || CurrentStep == null)
             {
                 return;
             }
@@ -507,7 +508,7 @@ namespace Snan.Ritual
 
         private void OnDipCompleted(DipCompleted evt)
         {
-            if (!_isRunning || CurrentStep == null || CurrentStep.Completion != RitualCompletionType.DipCount)
+            if (openEndedDips || !_isRunning || CurrentStep == null || CurrentStep.Completion != RitualCompletionType.DipCount)
             {
                 return;
             }

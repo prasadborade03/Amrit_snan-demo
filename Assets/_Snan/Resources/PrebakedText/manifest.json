@@ -1,0 +1,2494 @@
+{
+  "entries": [
+    {
+      "resourcePath": "PrebakedText/en/ui_lang_hi",
+      "lang": "en",
+      "key": "ui.lang.hi"
+    },
+    {
+      "resourcePath": "PrebakedText/en/ui_lang_mr",
+      "lang": "en",
+      "key": "ui.lang.mr"
+    },
+    {
+      "resourcePath": "PrebakedText/en/snan_chant",
+      "lang": "en",
+      "key": "snan.chant"
+    },
+    {
+      "resourcePath": "PrebakedText/en/snan_history",
+      "lang": "en",
+      "key": "snan.history"
+    },
+    {
+      "resourcePath": "PrebakedText/hi/ui_title",
+      "lang": "hi",
+      "key": "ui.title"
+    },
+    {
+      "resourcePath": "PrebakedText/hi/ui_start",
+      "lang": "hi",
+      "key": "ui.start"
+    },
+    {
+      "resourcePath": "PrebakedText/hi/ui_click_to_begin",
+      "lang": "hi",
+      "key": "ui.click_to_begin"
+    },
+    {
+      "resourcePath": "PrebakedText/hi/ui_settings",
+      "lang": "hi",
+      "key": "ui.settings"
+    },
+    {
+      "resourcePath": "PrebakedText/hi/ui_language",
+      "lang": "hi",
+      "key": "ui.language"
+    },
+    {
+      "resourcePath": "PrebakedText/hi/ui_resume",
+      "lang": "hi",
+      "key": "ui.resume"
+    },
+    {
+      "resourcePath": "PrebakedText/hi/ui_back",
+      "lang": "hi",
+      "key": "ui.back"
+    },
+    {
+      "resourcePath": "PrebakedText/hi/ui_quit",
+      "lang": "hi",
+      "key": "ui.quit"
+    },
+    {
+      "resourcePath": "PrebakedText/hi/ui_controls",
+      "lang": "hi",
+      "key": "ui.controls"
+    },
+    {
+      "resourcePath": "PrebakedText/hi/ui_credits",
+      "lang": "hi",
+      "key": "ui.credits"
+    },
+    {
+      "resourcePath": "PrebakedText/hi/ui_pause",
+      "lang": "hi",
+      "key": "ui.pause"
+    },
+    {
+      "resourcePath": "PrebakedText/hi/ui_click_to_resume",
+      "lang": "hi",
+      "key": "ui.click_to_resume"
+    },
+    {
+      "resourcePath": "PrebakedText/hi/ui_mobile_notice",
+      "lang": "hi",
+      "key": "ui.mobile_notice"
+    },
+    {
+      "resourcePath": "PrebakedText/hi/ui_lang_hi",
+      "lang": "hi",
+      "key": "ui.lang.hi"
+    },
+    {
+      "resourcePath": "PrebakedText/hi/ui_lang_mr",
+      "lang": "hi",
+      "key": "ui.lang.mr"
+    },
+    {
+      "resourcePath": "PrebakedText/hi/ui_reset_defaults",
+      "lang": "hi",
+      "key": "ui.reset_defaults"
+    },
+    {
+      "resourcePath": "PrebakedText/hi/ui_text_backend_tmp",
+      "lang": "hi",
+      "key": "ui.text_backend.tmp"
+    },
+    {
+      "resourcePath": "PrebakedText/hi/ui_text_backend_prebaked",
+      "lang": "hi",
+      "key": "ui.text_backend.prebaked"
+    },
+    {
+      "resourcePath": "PrebakedText/hi/ui_volume_master",
+      "lang": "hi",
+      "key": "ui.volume.master"
+    },
+    {
+      "resourcePath": "PrebakedText/hi/ui_volume_music",
+      "lang": "hi",
+      "key": "ui.volume.music"
+    },
+    {
+      "resourcePath": "PrebakedText/hi/ui_volume_ambient",
+      "lang": "hi",
+      "key": "ui.volume.ambient"
+    },
+    {
+      "resourcePath": "PrebakedText/hi/ui_volume_voice",
+      "lang": "hi",
+      "key": "ui.volume.voice"
+    },
+    {
+      "resourcePath": "PrebakedText/hi/ui_volume_sfx",
+      "lang": "hi",
+      "key": "ui.volume.sfx"
+    },
+    {
+      "resourcePath": "PrebakedText/hi/ui_subtitles",
+      "lang": "hi",
+      "key": "ui.subtitles"
+    },
+    {
+      "resourcePath": "PrebakedText/hi/ui_mantra_show",
+      "lang": "hi",
+      "key": "ui.mantra.show"
+    },
+    {
+      "resourcePath": "PrebakedText/hi/ui_quality",
+      "lang": "hi",
+      "key": "ui.quality"
+    },
+    {
+      "resourcePath": "PrebakedText/hi/ui_comfort",
+      "lang": "hi",
+      "key": "ui.comfort"
+    },
+    {
+      "resourcePath": "PrebakedText/hi/ui_dips_choose",
+      "lang": "hi",
+      "key": "ui.dips.choose"
+    },
+    {
+      "resourcePath": "PrebakedText/hi/ui_main_menu",
+      "lang": "hi",
+      "key": "ui.main_menu"
+    },
+    {
+      "resourcePath": "PrebakedText/hi/ui_confirm",
+      "lang": "hi",
+      "key": "ui.confirm"
+    },
+    {
+      "resourcePath": "PrebakedText/hi/ui_skip",
+      "lang": "hi",
+      "key": "ui.skip"
+    },
+    {
+      "resourcePath": "PrebakedText/hi/ui_replay",
+      "lang": "hi",
+      "key": "ui.replay"
+    },
+    {
+      "resourcePath": "PrebakedText/hi/ui_loading",
+      "lang": "hi",
+      "key": "ui.loading"
+    },
+    {
+      "resourcePath": "PrebakedText/hi/ui_fullscreen",
+      "lang": "hi",
+      "key": "ui.fullscreen"
+    },
+    {
+      "resourcePath": "PrebakedText/hi/ui_menu_open",
+      "lang": "hi",
+      "key": "ui.menu_open"
+    },
+    {
+      "resourcePath": "PrebakedText/hi/ui_mantra_open",
+      "lang": "hi",
+      "key": "ui.mantra_open"
+    },
+    {
+      "resourcePath": "PrebakedText/hi/ui_mode_flat",
+      "lang": "hi",
+      "key": "ui.mode.flat"
+    },
+    {
+      "resourcePath": "PrebakedText/hi/ui_mode_vr",
+      "lang": "hi",
+      "key": "ui.mode.vr"
+    },
+    {
+      "resourcePath": "PrebakedText/hi/ui_mode_flat_active",
+      "lang": "hi",
+      "key": "ui.mode.flat_active"
+    },
+    {
+      "resourcePath": "PrebakedText/hi/ui_mode_vr_active",
+      "lang": "hi",
+      "key": "ui.mode.vr_active"
+    },
+    {
+      "resourcePath": "PrebakedText/hi/ui_mode_vr_unavailable",
+      "lang": "hi",
+      "key": "ui.mode.vr_unavailable"
+    },
+    {
+      "resourcePath": "PrebakedText/hi/ui_dips_3",
+      "lang": "hi",
+      "key": "ui.dips.3"
+    },
+    {
+      "resourcePath": "PrebakedText/hi/ui_dips_5",
+      "lang": "hi",
+      "key": "ui.dips.5"
+    },
+    {
+      "resourcePath": "PrebakedText/hi/ui_dips_7",
+      "lang": "hi",
+      "key": "ui.dips.7"
+    },
+    {
+      "resourcePath": "PrebakedText/hi/ui_tab_audio",
+      "lang": "hi",
+      "key": "ui.tab.audio"
+    },
+    {
+      "resourcePath": "PrebakedText/hi/ui_tab_language",
+      "lang": "hi",
+      "key": "ui.tab.language"
+    },
+    {
+      "resourcePath": "PrebakedText/hi/ui_tab_graphics",
+      "lang": "hi",
+      "key": "ui.tab.graphics"
+    },
+    {
+      "resourcePath": "PrebakedText/hi/ui_tab_controls",
+      "lang": "hi",
+      "key": "ui.tab.controls"
+    },
+    {
+      "resourcePath": "PrebakedText/hi/ui_tab_comfort",
+      "lang": "hi",
+      "key": "ui.tab.comfort"
+    },
+    {
+      "resourcePath": "PrebakedText/hi/ui_tab_accessibility",
+      "lang": "hi",
+      "key": "ui.tab.accessibility"
+    },
+    {
+      "resourcePath": "PrebakedText/hi/ui_mute_unfocused",
+      "lang": "hi",
+      "key": "ui.mute_unfocused"
+    },
+    {
+      "resourcePath": "PrebakedText/hi/ui_subtitles_size",
+      "lang": "hi",
+      "key": "ui.subtitles.size"
+    },
+    {
+      "resourcePath": "PrebakedText/hi/ui_size_small",
+      "lang": "hi",
+      "key": "ui.size.small"
+    },
+    {
+      "resourcePath": "PrebakedText/hi/ui_size_medium",
+      "lang": "hi",
+      "key": "ui.size.medium"
+    },
+    {
+      "resourcePath": "PrebakedText/hi/ui_size_large",
+      "lang": "hi",
+      "key": "ui.size.large"
+    },
+    {
+      "resourcePath": "PrebakedText/hi/ui_mantra_devanagari",
+      "lang": "hi",
+      "key": "ui.mantra.devanagari"
+    },
+    {
+      "resourcePath": "PrebakedText/hi/ui_mantra_translit",
+      "lang": "hi",
+      "key": "ui.mantra.translit"
+    },
+    {
+      "resourcePath": "PrebakedText/hi/ui_mantra_meaning",
+      "lang": "hi",
+      "key": "ui.mantra.meaning"
+    },
+    {
+      "resourcePath": "PrebakedText/hi/ui_quality_low",
+      "lang": "hi",
+      "key": "ui.quality.low"
+    },
+    {
+      "resourcePath": "PrebakedText/hi/ui_quality_medium",
+      "lang": "hi",
+      "key": "ui.quality.medium"
+    },
+    {
+      "resourcePath": "PrebakedText/hi/ui_quality_high",
+      "lang": "hi",
+      "key": "ui.quality.high"
+    },
+    {
+      "resourcePath": "PrebakedText/hi/ui_render_scale",
+      "lang": "hi",
+      "key": "ui.render_scale"
+    },
+    {
+      "resourcePath": "PrebakedText/hi/ui_fov",
+      "lang": "hi",
+      "key": "ui.fov"
+    },
+    {
+      "resourcePath": "PrebakedText/hi/ui_show_fps",
+      "lang": "hi",
+      "key": "ui.show_fps"
+    },
+    {
+      "resourcePath": "PrebakedText/hi/ui_sensitivity",
+      "lang": "hi",
+      "key": "ui.sensitivity"
+    },
+    {
+      "resourcePath": "PrebakedText/hi/ui_invert_y",
+      "lang": "hi",
+      "key": "ui.invert_y"
+    },
+    {
+      "resourcePath": "PrebakedText/hi/ui_rumble",
+      "lang": "hi",
+      "key": "ui.rumble"
+    },
+    {
+      "resourcePath": "PrebakedText/hi/ui_head_bob",
+      "lang": "hi",
+      "key": "ui.head_bob"
+    },
+    {
+      "resourcePath": "PrebakedText/hi/ui_reduce_motion",
+      "lang": "hi",
+      "key": "ui.reduce_motion"
+    },
+    {
+      "resourcePath": "PrebakedText/hi/ui_turn_style",
+      "lang": "hi",
+      "key": "ui.turn_style"
+    },
+    {
+      "resourcePath": "PrebakedText/hi/ui_locomotion",
+      "lang": "hi",
+      "key": "ui.locomotion"
+    },
+    {
+      "resourcePath": "PrebakedText/hi/ui_move_vignette",
+      "lang": "hi",
+      "key": "ui.move_vignette"
+    },
+    {
+      "resourcePath": "PrebakedText/hi/ui_dominant_hand",
+      "lang": "hi",
+      "key": "ui.dominant_hand"
+    },
+    {
+      "resourcePath": "PrebakedText/hi/ui_seated_mode",
+      "lang": "hi",
+      "key": "ui.seated_mode"
+    },
+    {
+      "resourcePath": "PrebakedText/hi/ui_haptics_intensity",
+      "lang": "hi",
+      "key": "ui.haptics_intensity"
+    },
+    {
+      "resourcePath": "PrebakedText/hi/ui_dips_default",
+      "lang": "hi",
+      "key": "ui.dips.default"
+    },
+    {
+      "resourcePath": "PrebakedText/hi/step_arrival_title",
+      "lang": "hi",
+      "key": "step.arrival.title"
+    },
+    {
+      "resourcePath": "PrebakedText/hi/step_arrival_instr",
+      "lang": "hi",
+      "key": "step.arrival.instr"
+    },
+    {
+      "resourcePath": "PrebakedText/hi/step_pranam_title",
+      "lang": "hi",
+      "key": "step.pranam.title"
+    },
+    {
+      "resourcePath": "PrebakedText/hi/step_pranam_instr",
+      "lang": "hi",
+      "key": "step.pranam.instr"
+    },
+    {
+      "resourcePath": "PrebakedText/hi/step_sankalp_title",
+      "lang": "hi",
+      "key": "step.sankalp.title"
+    },
+    {
+      "resourcePath": "PrebakedText/hi/step_sankalp_instr",
+      "lang": "hi",
+      "key": "step.sankalp.instr"
+    },
+    {
+      "resourcePath": "PrebakedText/hi/step_enter_title",
+      "lang": "hi",
+      "key": "step.enter.title"
+    },
+    {
+      "resourcePath": "PrebakedText/hi/step_enter_instr",
+      "lang": "hi",
+      "key": "step.enter.instr"
+    },
+    {
+      "resourcePath": "PrebakedText/hi/step_sprinkle_title",
+      "lang": "hi",
+      "key": "step.sprinkle.title"
+    },
+    {
+      "resourcePath": "PrebakedText/hi/step_sprinkle_instr",
+      "lang": "hi",
+      "key": "step.sprinkle.instr"
+    },
+    {
+      "resourcePath": "PrebakedText/hi/step_mantra_title",
+      "lang": "hi",
+      "key": "step.mantra.title"
+    },
+    {
+      "resourcePath": "PrebakedText/hi/step_mantra_instr",
+      "lang": "hi",
+      "key": "step.mantra.instr"
+    },
+    {
+      "resourcePath": "PrebakedText/hi/step_dips_title",
+      "lang": "hi",
+      "key": "step.dips.title"
+    },
+    {
+      "resourcePath": "PrebakedText/hi/step_dips_instr__0_3",
+      "lang": "hi",
+      "key": "step.dips.instr__0_3"
+    },
+    {
+      "resourcePath": "PrebakedText/hi/step_dips_instr__1_3",
+      "lang": "hi",
+      "key": "step.dips.instr__1_3"
+    },
+    {
+      "resourcePath": "PrebakedText/hi/step_dips_instr__2_3",
+      "lang": "hi",
+      "key": "step.dips.instr__2_3"
+    },
+    {
+      "resourcePath": "PrebakedText/hi/step_dips_instr__3_3",
+      "lang": "hi",
+      "key": "step.dips.instr__3_3"
+    },
+    {
+      "resourcePath": "PrebakedText/hi/step_dips_instr__0_5",
+      "lang": "hi",
+      "key": "step.dips.instr__0_5"
+    },
+    {
+      "resourcePath": "PrebakedText/hi/step_dips_instr__1_5",
+      "lang": "hi",
+      "key": "step.dips.instr__1_5"
+    },
+    {
+      "resourcePath": "PrebakedText/hi/step_dips_instr__2_5",
+      "lang": "hi",
+      "key": "step.dips.instr__2_5"
+    },
+    {
+      "resourcePath": "PrebakedText/hi/step_dips_instr__3_5",
+      "lang": "hi",
+      "key": "step.dips.instr__3_5"
+    },
+    {
+      "resourcePath": "PrebakedText/hi/step_dips_instr__4_5",
+      "lang": "hi",
+      "key": "step.dips.instr__4_5"
+    },
+    {
+      "resourcePath": "PrebakedText/hi/step_dips_instr__5_5",
+      "lang": "hi",
+      "key": "step.dips.instr__5_5"
+    },
+    {
+      "resourcePath": "PrebakedText/hi/step_dips_instr__0_7",
+      "lang": "hi",
+      "key": "step.dips.instr__0_7"
+    },
+    {
+      "resourcePath": "PrebakedText/hi/step_dips_instr__1_7",
+      "lang": "hi",
+      "key": "step.dips.instr__1_7"
+    },
+    {
+      "resourcePath": "PrebakedText/hi/step_dips_instr__2_7",
+      "lang": "hi",
+      "key": "step.dips.instr__2_7"
+    },
+    {
+      "resourcePath": "PrebakedText/hi/step_dips_instr__3_7",
+      "lang": "hi",
+      "key": "step.dips.instr__3_7"
+    },
+    {
+      "resourcePath": "PrebakedText/hi/step_dips_instr__4_7",
+      "lang": "hi",
+      "key": "step.dips.instr__4_7"
+    },
+    {
+      "resourcePath": "PrebakedText/hi/step_dips_instr__5_7",
+      "lang": "hi",
+      "key": "step.dips.instr__5_7"
+    },
+    {
+      "resourcePath": "PrebakedText/hi/step_dips_instr__6_7",
+      "lang": "hi",
+      "key": "step.dips.instr__6_7"
+    },
+    {
+      "resourcePath": "PrebakedText/hi/step_dips_instr__7_7",
+      "lang": "hi",
+      "key": "step.dips.instr__7_7"
+    },
+    {
+      "resourcePath": "PrebakedText/hi/step_arghya_title",
+      "lang": "hi",
+      "key": "step.arghya.title"
+    },
+    {
+      "resourcePath": "PrebakedText/hi/step_arghya_instr",
+      "lang": "hi",
+      "key": "step.arghya.instr"
+    },
+    {
+      "resourcePath": "PrebakedText/hi/step_deepdaan_title",
+      "lang": "hi",
+      "key": "step.deepdaan.title"
+    },
+    {
+      "resourcePath": "PrebakedText/hi/step_deepdaan_instr",
+      "lang": "hi",
+      "key": "step.deepdaan.instr"
+    },
+    {
+      "resourcePath": "PrebakedText/hi/step_exit_title",
+      "lang": "hi",
+      "key": "step.exit.title"
+    },
+    {
+      "resourcePath": "PrebakedText/hi/step_exit_instr",
+      "lang": "hi",
+      "key": "step.exit.instr"
+    },
+    {
+      "resourcePath": "PrebakedText/hi/prompt_interact__E",
+      "lang": "hi",
+      "key": "prompt.interact__E"
+    },
+    {
+      "resourcePath": "PrebakedText/hi/prompt_interact__F",
+      "lang": "hi",
+      "key": "prompt.interact__F"
+    },
+    {
+      "resourcePath": "PrebakedText/hi/prompt_interact__X",
+      "lang": "hi",
+      "key": "prompt.interact__X"
+    },
+    {
+      "resourcePath": "PrebakedText/hi/prompt_interact__Y",
+      "lang": "hi",
+      "key": "prompt.interact__Y"
+    },
+    {
+      "resourcePath": "PrebakedText/hi/prompt_interact__Trigger",
+      "lang": "hi",
+      "key": "prompt.interact__Trigger"
+    },
+    {
+      "resourcePath": "PrebakedText/hi/prompt_interact__A",
+      "lang": "hi",
+      "key": "prompt.interact__A"
+    },
+    {
+      "resourcePath": "PrebakedText/hi/prompt_interact__B",
+      "lang": "hi",
+      "key": "prompt.interact__B"
+    },
+    {
+      "resourcePath": "PrebakedText/hi/prompt_interact__Grip",
+      "lang": "hi",
+      "key": "prompt.interact__Grip"
+    },
+    {
+      "resourcePath": "PrebakedText/hi/prompt_hold__E",
+      "lang": "hi",
+      "key": "prompt.hold__E"
+    },
+    {
+      "resourcePath": "PrebakedText/hi/prompt_hold__F",
+      "lang": "hi",
+      "key": "prompt.hold__F"
+    },
+    {
+      "resourcePath": "PrebakedText/hi/prompt_hold__X",
+      "lang": "hi",
+      "key": "prompt.hold__X"
+    },
+    {
+      "resourcePath": "PrebakedText/hi/prompt_hold__Y",
+      "lang": "hi",
+      "key": "prompt.hold__Y"
+    },
+    {
+      "resourcePath": "PrebakedText/hi/prompt_hold__Trigger",
+      "lang": "hi",
+      "key": "prompt.hold__Trigger"
+    },
+    {
+      "resourcePath": "PrebakedText/hi/prompt_hold__A",
+      "lang": "hi",
+      "key": "prompt.hold__A"
+    },
+    {
+      "resourcePath": "PrebakedText/hi/prompt_hold__B",
+      "lang": "hi",
+      "key": "prompt.hold__B"
+    },
+    {
+      "resourcePath": "PrebakedText/hi/prompt_hold__Grip",
+      "lang": "hi",
+      "key": "prompt.hold__Grip"
+    },
+    {
+      "resourcePath": "PrebakedText/hi/prompt_pranam__E",
+      "lang": "hi",
+      "key": "prompt.pranam__E"
+    },
+    {
+      "resourcePath": "PrebakedText/hi/prompt_pranam__F",
+      "lang": "hi",
+      "key": "prompt.pranam__F"
+    },
+    {
+      "resourcePath": "PrebakedText/hi/prompt_pranam__X",
+      "lang": "hi",
+      "key": "prompt.pranam__X"
+    },
+    {
+      "resourcePath": "PrebakedText/hi/prompt_pranam__Y",
+      "lang": "hi",
+      "key": "prompt.pranam__Y"
+    },
+    {
+      "resourcePath": "PrebakedText/hi/prompt_pranam__Trigger",
+      "lang": "hi",
+      "key": "prompt.pranam__Trigger"
+    },
+    {
+      "resourcePath": "PrebakedText/hi/prompt_pranam__A",
+      "lang": "hi",
+      "key": "prompt.pranam__A"
+    },
+    {
+      "resourcePath": "PrebakedText/hi/prompt_pranam__B",
+      "lang": "hi",
+      "key": "prompt.pranam__B"
+    },
+    {
+      "resourcePath": "PrebakedText/hi/prompt_pranam__Grip",
+      "lang": "hi",
+      "key": "prompt.pranam__Grip"
+    },
+    {
+      "resourcePath": "PrebakedText/hi/prompt_sankalp__E",
+      "lang": "hi",
+      "key": "prompt.sankalp__E"
+    },
+    {
+      "resourcePath": "PrebakedText/hi/prompt_sankalp__F",
+      "lang": "hi",
+      "key": "prompt.sankalp__F"
+    },
+    {
+      "resourcePath": "PrebakedText/hi/prompt_sankalp__X",
+      "lang": "hi",
+      "key": "prompt.sankalp__X"
+    },
+    {
+      "resourcePath": "PrebakedText/hi/prompt_sankalp__Y",
+      "lang": "hi",
+      "key": "prompt.sankalp__Y"
+    },
+    {
+      "resourcePath": "PrebakedText/hi/prompt_sankalp__Trigger",
+      "lang": "hi",
+      "key": "prompt.sankalp__Trigger"
+    },
+    {
+      "resourcePath": "PrebakedText/hi/prompt_sankalp__A",
+      "lang": "hi",
+      "key": "prompt.sankalp__A"
+    },
+    {
+      "resourcePath": "PrebakedText/hi/prompt_sankalp__B",
+      "lang": "hi",
+      "key": "prompt.sankalp__B"
+    },
+    {
+      "resourcePath": "PrebakedText/hi/prompt_sankalp__Grip",
+      "lang": "hi",
+      "key": "prompt.sankalp__Grip"
+    },
+    {
+      "resourcePath": "PrebakedText/hi/prompt_touch_water__E",
+      "lang": "hi",
+      "key": "prompt.touch_water__E"
+    },
+    {
+      "resourcePath": "PrebakedText/hi/prompt_touch_water__F",
+      "lang": "hi",
+      "key": "prompt.touch_water__F"
+    },
+    {
+      "resourcePath": "PrebakedText/hi/prompt_touch_water__X",
+      "lang": "hi",
+      "key": "prompt.touch_water__X"
+    },
+    {
+      "resourcePath": "PrebakedText/hi/prompt_touch_water__Y",
+      "lang": "hi",
+      "key": "prompt.touch_water__Y"
+    },
+    {
+      "resourcePath": "PrebakedText/hi/prompt_touch_water__Trigger",
+      "lang": "hi",
+      "key": "prompt.touch_water__Trigger"
+    },
+    {
+      "resourcePath": "PrebakedText/hi/prompt_touch_water__A",
+      "lang": "hi",
+      "key": "prompt.touch_water__A"
+    },
+    {
+      "resourcePath": "PrebakedText/hi/prompt_touch_water__B",
+      "lang": "hi",
+      "key": "prompt.touch_water__B"
+    },
+    {
+      "resourcePath": "PrebakedText/hi/prompt_touch_water__Grip",
+      "lang": "hi",
+      "key": "prompt.touch_water__Grip"
+    },
+    {
+      "resourcePath": "PrebakedText/hi/prompt_arghya__E",
+      "lang": "hi",
+      "key": "prompt.arghya__E"
+    },
+    {
+      "resourcePath": "PrebakedText/hi/prompt_arghya__F",
+      "lang": "hi",
+      "key": "prompt.arghya__F"
+    },
+    {
+      "resourcePath": "PrebakedText/hi/prompt_arghya__X",
+      "lang": "hi",
+      "key": "prompt.arghya__X"
+    },
+    {
+      "resourcePath": "PrebakedText/hi/prompt_arghya__Y",
+      "lang": "hi",
+      "key": "prompt.arghya__Y"
+    },
+    {
+      "resourcePath": "PrebakedText/hi/prompt_arghya__Trigger",
+      "lang": "hi",
+      "key": "prompt.arghya__Trigger"
+    },
+    {
+      "resourcePath": "PrebakedText/hi/prompt_arghya__A",
+      "lang": "hi",
+      "key": "prompt.arghya__A"
+    },
+    {
+      "resourcePath": "PrebakedText/hi/prompt_arghya__B",
+      "lang": "hi",
+      "key": "prompt.arghya__B"
+    },
+    {
+      "resourcePath": "PrebakedText/hi/prompt_arghya__Grip",
+      "lang": "hi",
+      "key": "prompt.arghya__Grip"
+    },
+    {
+      "resourcePath": "PrebakedText/hi/prompt_deepdaan__E",
+      "lang": "hi",
+      "key": "prompt.deepdaan__E"
+    },
+    {
+      "resourcePath": "PrebakedText/hi/prompt_deepdaan__F",
+      "lang": "hi",
+      "key": "prompt.deepdaan__F"
+    },
+    {
+      "resourcePath": "PrebakedText/hi/prompt_deepdaan__X",
+      "lang": "hi",
+      "key": "prompt.deepdaan__X"
+    },
+    {
+      "resourcePath": "PrebakedText/hi/prompt_deepdaan__Y",
+      "lang": "hi",
+      "key": "prompt.deepdaan__Y"
+    },
+    {
+      "resourcePath": "PrebakedText/hi/prompt_deepdaan__Trigger",
+      "lang": "hi",
+      "key": "prompt.deepdaan__Trigger"
+    },
+    {
+      "resourcePath": "PrebakedText/hi/prompt_deepdaan__A",
+      "lang": "hi",
+      "key": "prompt.deepdaan__A"
+    },
+    {
+      "resourcePath": "PrebakedText/hi/prompt_deepdaan__B",
+      "lang": "hi",
+      "key": "prompt.deepdaan__B"
+    },
+    {
+      "resourcePath": "PrebakedText/hi/prompt_deepdaan__Grip",
+      "lang": "hi",
+      "key": "prompt.deepdaan__Grip"
+    },
+    {
+      "resourcePath": "PrebakedText/hi/prompt_sandbox_test__E",
+      "lang": "hi",
+      "key": "prompt.sandbox_test__E"
+    },
+    {
+      "resourcePath": "PrebakedText/hi/prompt_sandbox_test__F",
+      "lang": "hi",
+      "key": "prompt.sandbox_test__F"
+    },
+    {
+      "resourcePath": "PrebakedText/hi/prompt_sandbox_test__X",
+      "lang": "hi",
+      "key": "prompt.sandbox_test__X"
+    },
+    {
+      "resourcePath": "PrebakedText/hi/prompt_sandbox_test__Y",
+      "lang": "hi",
+      "key": "prompt.sandbox_test__Y"
+    },
+    {
+      "resourcePath": "PrebakedText/hi/prompt_sandbox_test__Trigger",
+      "lang": "hi",
+      "key": "prompt.sandbox_test__Trigger"
+    },
+    {
+      "resourcePath": "PrebakedText/hi/prompt_sandbox_test__A",
+      "lang": "hi",
+      "key": "prompt.sandbox_test__A"
+    },
+    {
+      "resourcePath": "PrebakedText/hi/prompt_sandbox_test__B",
+      "lang": "hi",
+      "key": "prompt.sandbox_test__B"
+    },
+    {
+      "resourcePath": "PrebakedText/hi/prompt_sandbox_test__Grip",
+      "lang": "hi",
+      "key": "prompt.sandbox_test__Grip"
+    },
+    {
+      "resourcePath": "PrebakedText/hi/prompt_dip__E",
+      "lang": "hi",
+      "key": "prompt.dip__E"
+    },
+    {
+      "resourcePath": "PrebakedText/hi/prompt_dip__F",
+      "lang": "hi",
+      "key": "prompt.dip__F"
+    },
+    {
+      "resourcePath": "PrebakedText/hi/prompt_dip__X",
+      "lang": "hi",
+      "key": "prompt.dip__X"
+    },
+    {
+      "resourcePath": "PrebakedText/hi/prompt_dip__Y",
+      "lang": "hi",
+      "key": "prompt.dip__Y"
+    },
+    {
+      "resourcePath": "PrebakedText/hi/prompt_dip__Trigger",
+      "lang": "hi",
+      "key": "prompt.dip__Trigger"
+    },
+    {
+      "resourcePath": "PrebakedText/hi/prompt_dip__A",
+      "lang": "hi",
+      "key": "prompt.dip__A"
+    },
+    {
+      "resourcePath": "PrebakedText/hi/prompt_dip__B",
+      "lang": "hi",
+      "key": "prompt.dip__B"
+    },
+    {
+      "resourcePath": "PrebakedText/hi/prompt_dip__Grip",
+      "lang": "hi",
+      "key": "prompt.dip__Grip"
+    },
+    {
+      "resourcePath": "PrebakedText/hi/prompt_dip_too_shallow",
+      "lang": "hi",
+      "key": "prompt.dip_too_shallow"
+    },
+    {
+      "resourcePath": "PrebakedText/hi/prompt_arghya_face_east",
+      "lang": "hi",
+      "key": "prompt.arghya_face_east"
+    },
+    {
+      "resourcePath": "PrebakedText/hi/mantra_snan_meaning",
+      "lang": "hi",
+      "key": "mantra.snan.meaning"
+    },
+    {
+      "resourcePath": "PrebakedText/hi/mantra_play",
+      "lang": "hi",
+      "key": "mantra.play"
+    },
+    {
+      "resourcePath": "PrebakedText/hi/mantra_music_play",
+      "lang": "hi",
+      "key": "mantra.music_play"
+    },
+    {
+      "resourcePath": "PrebakedText/hi/mantra_music_pause",
+      "lang": "hi",
+      "key": "mantra.music_pause"
+    },
+    {
+      "resourcePath": "PrebakedText/hi/controls_scheme_kbm",
+      "lang": "hi",
+      "key": "controls.scheme.kbm"
+    },
+    {
+      "resourcePath": "PrebakedText/hi/controls_scheme_gamepad",
+      "lang": "hi",
+      "key": "controls.scheme.gamepad"
+    },
+    {
+      "resourcePath": "PrebakedText/hi/controls_scheme_xr",
+      "lang": "hi",
+      "key": "controls.scheme.xr"
+    },
+    {
+      "resourcePath": "PrebakedText/hi/controls_body_kbm",
+      "lang": "hi",
+      "key": "controls.body.kbm"
+    },
+    {
+      "resourcePath": "PrebakedText/hi/controls_body_gamepad",
+      "lang": "hi",
+      "key": "controls.body.gamepad"
+    },
+    {
+      "resourcePath": "PrebakedText/hi/controls_body_xr",
+      "lang": "hi",
+      "key": "controls.body.xr"
+    },
+    {
+      "resourcePath": "PrebakedText/hi/sandbox_title",
+      "lang": "hi",
+      "key": "sandbox.title"
+    },
+    {
+      "resourcePath": "PrebakedText/hi/sandbox_controls_hint",
+      "lang": "hi",
+      "key": "sandbox.controls_hint"
+    },
+    {
+      "resourcePath": "PrebakedText/hi/sandbox_gate0_title",
+      "lang": "hi",
+      "key": "sandbox.gate0_title"
+    },
+    {
+      "resourcePath": "PrebakedText/hi/sandbox_toggle_renderer",
+      "lang": "hi",
+      "key": "sandbox.toggle_renderer"
+    },
+    {
+      "resourcePath": "PrebakedText/hi/sandbox_interact_done",
+      "lang": "hi",
+      "key": "sandbox.interact_done"
+    },
+    {
+      "resourcePath": "PrebakedText/hi/outro_title",
+      "lang": "hi",
+      "key": "outro.title"
+    },
+    {
+      "resourcePath": "PrebakedText/hi/outro_dips__0",
+      "lang": "hi",
+      "key": "outro.dips__0"
+    },
+    {
+      "resourcePath": "PrebakedText/hi/outro_dips__1",
+      "lang": "hi",
+      "key": "outro.dips__1"
+    },
+    {
+      "resourcePath": "PrebakedText/hi/outro_dips__2",
+      "lang": "hi",
+      "key": "outro.dips__2"
+    },
+    {
+      "resourcePath": "PrebakedText/hi/outro_dips__3",
+      "lang": "hi",
+      "key": "outro.dips__3"
+    },
+    {
+      "resourcePath": "PrebakedText/hi/outro_dips__4",
+      "lang": "hi",
+      "key": "outro.dips__4"
+    },
+    {
+      "resourcePath": "PrebakedText/hi/outro_dips__5",
+      "lang": "hi",
+      "key": "outro.dips__5"
+    },
+    {
+      "resourcePath": "PrebakedText/hi/outro_dips__6",
+      "lang": "hi",
+      "key": "outro.dips__6"
+    },
+    {
+      "resourcePath": "PrebakedText/hi/outro_dips__7",
+      "lang": "hi",
+      "key": "outro.dips__7"
+    },
+    {
+      "resourcePath": "PrebakedText/hi/outro_card1_title",
+      "lang": "hi",
+      "key": "outro.card1.title"
+    },
+    {
+      "resourcePath": "PrebakedText/hi/outro_card1_body",
+      "lang": "hi",
+      "key": "outro.card1.body"
+    },
+    {
+      "resourcePath": "PrebakedText/hi/outro_card2_title",
+      "lang": "hi",
+      "key": "outro.card2.title"
+    },
+    {
+      "resourcePath": "PrebakedText/hi/outro_card2_body",
+      "lang": "hi",
+      "key": "outro.card2.body"
+    },
+    {
+      "resourcePath": "PrebakedText/hi/outro_card3_title",
+      "lang": "hi",
+      "key": "outro.card3.title"
+    },
+    {
+      "resourcePath": "PrebakedText/hi/outro_card3_body",
+      "lang": "hi",
+      "key": "outro.card3.body"
+    },
+    {
+      "resourcePath": "PrebakedText/hi/outro_prev",
+      "lang": "hi",
+      "key": "outro.prev"
+    },
+    {
+      "resourcePath": "PrebakedText/hi/outro_next",
+      "lang": "hi",
+      "key": "outro.next"
+    },
+    {
+      "resourcePath": "PrebakedText/hi/vo_river_welcome",
+      "lang": "hi",
+      "key": "vo.river_welcome"
+    },
+    {
+      "resourcePath": "PrebakedText/hi/vo_arrival",
+      "lang": "hi",
+      "key": "vo.arrival"
+    },
+    {
+      "resourcePath": "PrebakedText/hi/vo_pranam",
+      "lang": "hi",
+      "key": "vo.pranam"
+    },
+    {
+      "resourcePath": "PrebakedText/hi/vo_sankalp",
+      "lang": "hi",
+      "key": "vo.sankalp"
+    },
+    {
+      "resourcePath": "PrebakedText/hi/vo_enter",
+      "lang": "hi",
+      "key": "vo.enter"
+    },
+    {
+      "resourcePath": "PrebakedText/hi/vo_sprinkle",
+      "lang": "hi",
+      "key": "vo.sprinkle"
+    },
+    {
+      "resourcePath": "PrebakedText/hi/vo_mantra",
+      "lang": "hi",
+      "key": "vo.mantra"
+    },
+    {
+      "resourcePath": "PrebakedText/hi/vo_dips",
+      "lang": "hi",
+      "key": "vo.dips"
+    },
+    {
+      "resourcePath": "PrebakedText/hi/vo_dips_complete",
+      "lang": "hi",
+      "key": "vo.dips_complete"
+    },
+    {
+      "resourcePath": "PrebakedText/hi/vo_arghya",
+      "lang": "hi",
+      "key": "vo.arghya"
+    },
+    {
+      "resourcePath": "PrebakedText/hi/vo_deepdaan",
+      "lang": "hi",
+      "key": "vo.deepdaan"
+    },
+    {
+      "resourcePath": "PrebakedText/hi/vo_exit",
+      "lang": "hi",
+      "key": "vo.exit"
+    },
+    {
+      "resourcePath": "PrebakedText/hi/legal_disclaimer",
+      "lang": "hi",
+      "key": "legal.disclaimer"
+    },
+    {
+      "resourcePath": "PrebakedText/hi/snan_water",
+      "lang": "hi",
+      "key": "snan.water"
+    },
+    {
+      "resourcePath": "PrebakedText/hi/snan_dipVr",
+      "lang": "hi",
+      "key": "snan.dipVr"
+    },
+    {
+      "resourcePath": "PrebakedText/hi/snan_dipFlat",
+      "lang": "hi",
+      "key": "snan.dipFlat"
+    },
+    {
+      "resourcePath": "PrebakedText/hi/snan_table",
+      "lang": "hi",
+      "key": "snan.table"
+    },
+    {
+      "resourcePath": "PrebakedText/hi/snan_grabVr",
+      "lang": "hi",
+      "key": "snan.grabVr"
+    },
+    {
+      "resourcePath": "PrebakedText/hi/snan_grabFlat",
+      "lang": "hi",
+      "key": "snan.grabFlat"
+    },
+    {
+      "resourcePath": "PrebakedText/hi/snan_dropVr",
+      "lang": "hi",
+      "key": "snan.dropVr"
+    },
+    {
+      "resourcePath": "PrebakedText/hi/snan_dropFlat",
+      "lang": "hi",
+      "key": "snan.dropFlat"
+    },
+    {
+      "resourcePath": "PrebakedText/hi/snan_carry",
+      "lang": "hi",
+      "key": "snan.carry"
+    },
+    {
+      "resourcePath": "PrebakedText/hi/snan_offered",
+      "lang": "hi",
+      "key": "snan.offered"
+    },
+    {
+      "resourcePath": "PrebakedText/hi/snan_deeper",
+      "lang": "hi",
+      "key": "snan.deeper"
+    },
+    {
+      "resourcePath": "PrebakedText/hi/snan_mantra_details",
+      "lang": "hi",
+      "key": "snan.mantra_details"
+    },
+    {
+      "resourcePath": "PrebakedText/hi/snan_controls_desktop",
+      "lang": "hi",
+      "key": "snan.controls.desktop"
+    },
+    {
+      "resourcePath": "PrebakedText/hi/snan_chant",
+      "lang": "hi",
+      "key": "snan.chant"
+    },
+    {
+      "resourcePath": "PrebakedText/hi/snan_history",
+      "lang": "hi",
+      "key": "snan.history"
+    },
+    {
+      "resourcePath": "PrebakedText/mr/ui_title",
+      "lang": "mr",
+      "key": "ui.title"
+    },
+    {
+      "resourcePath": "PrebakedText/mr/ui_start",
+      "lang": "mr",
+      "key": "ui.start"
+    },
+    {
+      "resourcePath": "PrebakedText/mr/ui_click_to_begin",
+      "lang": "mr",
+      "key": "ui.click_to_begin"
+    },
+    {
+      "resourcePath": "PrebakedText/mr/ui_settings",
+      "lang": "mr",
+      "key": "ui.settings"
+    },
+    {
+      "resourcePath": "PrebakedText/mr/ui_language",
+      "lang": "mr",
+      "key": "ui.language"
+    },
+    {
+      "resourcePath": "PrebakedText/mr/ui_resume",
+      "lang": "mr",
+      "key": "ui.resume"
+    },
+    {
+      "resourcePath": "PrebakedText/mr/ui_back",
+      "lang": "mr",
+      "key": "ui.back"
+    },
+    {
+      "resourcePath": "PrebakedText/mr/ui_quit",
+      "lang": "mr",
+      "key": "ui.quit"
+    },
+    {
+      "resourcePath": "PrebakedText/mr/ui_controls",
+      "lang": "mr",
+      "key": "ui.controls"
+    },
+    {
+      "resourcePath": "PrebakedText/mr/ui_credits",
+      "lang": "mr",
+      "key": "ui.credits"
+    },
+    {
+      "resourcePath": "PrebakedText/mr/ui_pause",
+      "lang": "mr",
+      "key": "ui.pause"
+    },
+    {
+      "resourcePath": "PrebakedText/mr/ui_click_to_resume",
+      "lang": "mr",
+      "key": "ui.click_to_resume"
+    },
+    {
+      "resourcePath": "PrebakedText/mr/ui_mobile_notice",
+      "lang": "mr",
+      "key": "ui.mobile_notice"
+    },
+    {
+      "resourcePath": "PrebakedText/mr/ui_lang_hi",
+      "lang": "mr",
+      "key": "ui.lang.hi"
+    },
+    {
+      "resourcePath": "PrebakedText/mr/ui_lang_mr",
+      "lang": "mr",
+      "key": "ui.lang.mr"
+    },
+    {
+      "resourcePath": "PrebakedText/mr/ui_reset_defaults",
+      "lang": "mr",
+      "key": "ui.reset_defaults"
+    },
+    {
+      "resourcePath": "PrebakedText/mr/ui_text_backend_tmp",
+      "lang": "mr",
+      "key": "ui.text_backend.tmp"
+    },
+    {
+      "resourcePath": "PrebakedText/mr/ui_text_backend_prebaked",
+      "lang": "mr",
+      "key": "ui.text_backend.prebaked"
+    },
+    {
+      "resourcePath": "PrebakedText/mr/ui_volume_master",
+      "lang": "mr",
+      "key": "ui.volume.master"
+    },
+    {
+      "resourcePath": "PrebakedText/mr/ui_volume_music",
+      "lang": "mr",
+      "key": "ui.volume.music"
+    },
+    {
+      "resourcePath": "PrebakedText/mr/ui_volume_ambient",
+      "lang": "mr",
+      "key": "ui.volume.ambient"
+    },
+    {
+      "resourcePath": "PrebakedText/mr/ui_volume_voice",
+      "lang": "mr",
+      "key": "ui.volume.voice"
+    },
+    {
+      "resourcePath": "PrebakedText/mr/ui_volume_sfx",
+      "lang": "mr",
+      "key": "ui.volume.sfx"
+    },
+    {
+      "resourcePath": "PrebakedText/mr/ui_subtitles",
+      "lang": "mr",
+      "key": "ui.subtitles"
+    },
+    {
+      "resourcePath": "PrebakedText/mr/ui_mantra_show",
+      "lang": "mr",
+      "key": "ui.mantra.show"
+    },
+    {
+      "resourcePath": "PrebakedText/mr/ui_quality",
+      "lang": "mr",
+      "key": "ui.quality"
+    },
+    {
+      "resourcePath": "PrebakedText/mr/ui_comfort",
+      "lang": "mr",
+      "key": "ui.comfort"
+    },
+    {
+      "resourcePath": "PrebakedText/mr/ui_dips_choose",
+      "lang": "mr",
+      "key": "ui.dips.choose"
+    },
+    {
+      "resourcePath": "PrebakedText/mr/ui_main_menu",
+      "lang": "mr",
+      "key": "ui.main_menu"
+    },
+    {
+      "resourcePath": "PrebakedText/mr/ui_confirm",
+      "lang": "mr",
+      "key": "ui.confirm"
+    },
+    {
+      "resourcePath": "PrebakedText/mr/ui_skip",
+      "lang": "mr",
+      "key": "ui.skip"
+    },
+    {
+      "resourcePath": "PrebakedText/mr/ui_replay",
+      "lang": "mr",
+      "key": "ui.replay"
+    },
+    {
+      "resourcePath": "PrebakedText/mr/ui_loading",
+      "lang": "mr",
+      "key": "ui.loading"
+    },
+    {
+      "resourcePath": "PrebakedText/mr/ui_fullscreen",
+      "lang": "mr",
+      "key": "ui.fullscreen"
+    },
+    {
+      "resourcePath": "PrebakedText/mr/ui_menu_open",
+      "lang": "mr",
+      "key": "ui.menu_open"
+    },
+    {
+      "resourcePath": "PrebakedText/mr/ui_mantra_open",
+      "lang": "mr",
+      "key": "ui.mantra_open"
+    },
+    {
+      "resourcePath": "PrebakedText/mr/ui_mode_flat",
+      "lang": "mr",
+      "key": "ui.mode.flat"
+    },
+    {
+      "resourcePath": "PrebakedText/mr/ui_mode_vr",
+      "lang": "mr",
+      "key": "ui.mode.vr"
+    },
+    {
+      "resourcePath": "PrebakedText/mr/ui_mode_flat_active",
+      "lang": "mr",
+      "key": "ui.mode.flat_active"
+    },
+    {
+      "resourcePath": "PrebakedText/mr/ui_mode_vr_active",
+      "lang": "mr",
+      "key": "ui.mode.vr_active"
+    },
+    {
+      "resourcePath": "PrebakedText/mr/ui_mode_vr_unavailable",
+      "lang": "mr",
+      "key": "ui.mode.vr_unavailable"
+    },
+    {
+      "resourcePath": "PrebakedText/mr/ui_dips_3",
+      "lang": "mr",
+      "key": "ui.dips.3"
+    },
+    {
+      "resourcePath": "PrebakedText/mr/ui_dips_5",
+      "lang": "mr",
+      "key": "ui.dips.5"
+    },
+    {
+      "resourcePath": "PrebakedText/mr/ui_dips_7",
+      "lang": "mr",
+      "key": "ui.dips.7"
+    },
+    {
+      "resourcePath": "PrebakedText/mr/ui_tab_audio",
+      "lang": "mr",
+      "key": "ui.tab.audio"
+    },
+    {
+      "resourcePath": "PrebakedText/mr/ui_tab_language",
+      "lang": "mr",
+      "key": "ui.tab.language"
+    },
+    {
+      "resourcePath": "PrebakedText/mr/ui_tab_graphics",
+      "lang": "mr",
+      "key": "ui.tab.graphics"
+    },
+    {
+      "resourcePath": "PrebakedText/mr/ui_tab_controls",
+      "lang": "mr",
+      "key": "ui.tab.controls"
+    },
+    {
+      "resourcePath": "PrebakedText/mr/ui_tab_comfort",
+      "lang": "mr",
+      "key": "ui.tab.comfort"
+    },
+    {
+      "resourcePath": "PrebakedText/mr/ui_tab_accessibility",
+      "lang": "mr",
+      "key": "ui.tab.accessibility"
+    },
+    {
+      "resourcePath": "PrebakedText/mr/ui_mute_unfocused",
+      "lang": "mr",
+      "key": "ui.mute_unfocused"
+    },
+    {
+      "resourcePath": "PrebakedText/mr/ui_subtitles_size",
+      "lang": "mr",
+      "key": "ui.subtitles.size"
+    },
+    {
+      "resourcePath": "PrebakedText/mr/ui_size_small",
+      "lang": "mr",
+      "key": "ui.size.small"
+    },
+    {
+      "resourcePath": "PrebakedText/mr/ui_size_medium",
+      "lang": "mr",
+      "key": "ui.size.medium"
+    },
+    {
+      "resourcePath": "PrebakedText/mr/ui_size_large",
+      "lang": "mr",
+      "key": "ui.size.large"
+    },
+    {
+      "resourcePath": "PrebakedText/mr/ui_mantra_devanagari",
+      "lang": "mr",
+      "key": "ui.mantra.devanagari"
+    },
+    {
+      "resourcePath": "PrebakedText/mr/ui_mantra_translit",
+      "lang": "mr",
+      "key": "ui.mantra.translit"
+    },
+    {
+      "resourcePath": "PrebakedText/mr/ui_mantra_meaning",
+      "lang": "mr",
+      "key": "ui.mantra.meaning"
+    },
+    {
+      "resourcePath": "PrebakedText/mr/ui_quality_low",
+      "lang": "mr",
+      "key": "ui.quality.low"
+    },
+    {
+      "resourcePath": "PrebakedText/mr/ui_quality_medium",
+      "lang": "mr",
+      "key": "ui.quality.medium"
+    },
+    {
+      "resourcePath": "PrebakedText/mr/ui_quality_high",
+      "lang": "mr",
+      "key": "ui.quality.high"
+    },
+    {
+      "resourcePath": "PrebakedText/mr/ui_render_scale",
+      "lang": "mr",
+      "key": "ui.render_scale"
+    },
+    {
+      "resourcePath": "PrebakedText/mr/ui_fov",
+      "lang": "mr",
+      "key": "ui.fov"
+    },
+    {
+      "resourcePath": "PrebakedText/mr/ui_show_fps",
+      "lang": "mr",
+      "key": "ui.show_fps"
+    },
+    {
+      "resourcePath": "PrebakedText/mr/ui_sensitivity",
+      "lang": "mr",
+      "key": "ui.sensitivity"
+    },
+    {
+      "resourcePath": "PrebakedText/mr/ui_invert_y",
+      "lang": "mr",
+      "key": "ui.invert_y"
+    },
+    {
+      "resourcePath": "PrebakedText/mr/ui_rumble",
+      "lang": "mr",
+      "key": "ui.rumble"
+    },
+    {
+      "resourcePath": "PrebakedText/mr/ui_head_bob",
+      "lang": "mr",
+      "key": "ui.head_bob"
+    },
+    {
+      "resourcePath": "PrebakedText/mr/ui_reduce_motion",
+      "lang": "mr",
+      "key": "ui.reduce_motion"
+    },
+    {
+      "resourcePath": "PrebakedText/mr/ui_turn_style",
+      "lang": "mr",
+      "key": "ui.turn_style"
+    },
+    {
+      "resourcePath": "PrebakedText/mr/ui_locomotion",
+      "lang": "mr",
+      "key": "ui.locomotion"
+    },
+    {
+      "resourcePath": "PrebakedText/mr/ui_move_vignette",
+      "lang": "mr",
+      "key": "ui.move_vignette"
+    },
+    {
+      "resourcePath": "PrebakedText/mr/ui_dominant_hand",
+      "lang": "mr",
+      "key": "ui.dominant_hand"
+    },
+    {
+      "resourcePath": "PrebakedText/mr/ui_seated_mode",
+      "lang": "mr",
+      "key": "ui.seated_mode"
+    },
+    {
+      "resourcePath": "PrebakedText/mr/ui_haptics_intensity",
+      "lang": "mr",
+      "key": "ui.haptics_intensity"
+    },
+    {
+      "resourcePath": "PrebakedText/mr/ui_dips_default",
+      "lang": "mr",
+      "key": "ui.dips.default"
+    },
+    {
+      "resourcePath": "PrebakedText/mr/step_arrival_title",
+      "lang": "mr",
+      "key": "step.arrival.title"
+    },
+    {
+      "resourcePath": "PrebakedText/mr/step_arrival_instr",
+      "lang": "mr",
+      "key": "step.arrival.instr"
+    },
+    {
+      "resourcePath": "PrebakedText/mr/step_pranam_title",
+      "lang": "mr",
+      "key": "step.pranam.title"
+    },
+    {
+      "resourcePath": "PrebakedText/mr/step_pranam_instr",
+      "lang": "mr",
+      "key": "step.pranam.instr"
+    },
+    {
+      "resourcePath": "PrebakedText/mr/step_sankalp_title",
+      "lang": "mr",
+      "key": "step.sankalp.title"
+    },
+    {
+      "resourcePath": "PrebakedText/mr/step_sankalp_instr",
+      "lang": "mr",
+      "key": "step.sankalp.instr"
+    },
+    {
+      "resourcePath": "PrebakedText/mr/step_enter_title",
+      "lang": "mr",
+      "key": "step.enter.title"
+    },
+    {
+      "resourcePath": "PrebakedText/mr/step_enter_instr",
+      "lang": "mr",
+      "key": "step.enter.instr"
+    },
+    {
+      "resourcePath": "PrebakedText/mr/step_sprinkle_title",
+      "lang": "mr",
+      "key": "step.sprinkle.title"
+    },
+    {
+      "resourcePath": "PrebakedText/mr/step_sprinkle_instr",
+      "lang": "mr",
+      "key": "step.sprinkle.instr"
+    },
+    {
+      "resourcePath": "PrebakedText/mr/step_mantra_title",
+      "lang": "mr",
+      "key": "step.mantra.title"
+    },
+    {
+      "resourcePath": "PrebakedText/mr/step_mantra_instr",
+      "lang": "mr",
+      "key": "step.mantra.instr"
+    },
+    {
+      "resourcePath": "PrebakedText/mr/step_dips_title",
+      "lang": "mr",
+      "key": "step.dips.title"
+    },
+    {
+      "resourcePath": "PrebakedText/mr/step_dips_instr__0_3",
+      "lang": "mr",
+      "key": "step.dips.instr__0_3"
+    },
+    {
+      "resourcePath": "PrebakedText/mr/step_dips_instr__1_3",
+      "lang": "mr",
+      "key": "step.dips.instr__1_3"
+    },
+    {
+      "resourcePath": "PrebakedText/mr/step_dips_instr__2_3",
+      "lang": "mr",
+      "key": "step.dips.instr__2_3"
+    },
+    {
+      "resourcePath": "PrebakedText/mr/step_dips_instr__3_3",
+      "lang": "mr",
+      "key": "step.dips.instr__3_3"
+    },
+    {
+      "resourcePath": "PrebakedText/mr/step_dips_instr__0_5",
+      "lang": "mr",
+      "key": "step.dips.instr__0_5"
+    },
+    {
+      "resourcePath": "PrebakedText/mr/step_dips_instr__1_5",
+      "lang": "mr",
+      "key": "step.dips.instr__1_5"
+    },
+    {
+      "resourcePath": "PrebakedText/mr/step_dips_instr__2_5",
+      "lang": "mr",
+      "key": "step.dips.instr__2_5"
+    },
+    {
+      "resourcePath": "PrebakedText/mr/step_dips_instr__3_5",
+      "lang": "mr",
+      "key": "step.dips.instr__3_5"
+    },
+    {
+      "resourcePath": "PrebakedText/mr/step_dips_instr__4_5",
+      "lang": "mr",
+      "key": "step.dips.instr__4_5"
+    },
+    {
+      "resourcePath": "PrebakedText/mr/step_dips_instr__5_5",
+      "lang": "mr",
+      "key": "step.dips.instr__5_5"
+    },
+    {
+      "resourcePath": "PrebakedText/mr/step_dips_instr__0_7",
+      "lang": "mr",
+      "key": "step.dips.instr__0_7"
+    },
+    {
+      "resourcePath": "PrebakedText/mr/step_dips_instr__1_7",
+      "lang": "mr",
+      "key": "step.dips.instr__1_7"
+    },
+    {
+      "resourcePath": "PrebakedText/mr/step_dips_instr__2_7",
+      "lang": "mr",
+      "key": "step.dips.instr__2_7"
+    },
+    {
+      "resourcePath": "PrebakedText/mr/step_dips_instr__3_7",
+      "lang": "mr",
+      "key": "step.dips.instr__3_7"
+    },
+    {
+      "resourcePath": "PrebakedText/mr/step_dips_instr__4_7",
+      "lang": "mr",
+      "key": "step.dips.instr__4_7"
+    },
+    {
+      "resourcePath": "PrebakedText/mr/step_dips_instr__5_7",
+      "lang": "mr",
+      "key": "step.dips.instr__5_7"
+    },
+    {
+      "resourcePath": "PrebakedText/mr/step_dips_instr__6_7",
+      "lang": "mr",
+      "key": "step.dips.instr__6_7"
+    },
+    {
+      "resourcePath": "PrebakedText/mr/step_dips_instr__7_7",
+      "lang": "mr",
+      "key": "step.dips.instr__7_7"
+    },
+    {
+      "resourcePath": "PrebakedText/mr/step_arghya_title",
+      "lang": "mr",
+      "key": "step.arghya.title"
+    },
+    {
+      "resourcePath": "PrebakedText/mr/step_arghya_instr",
+      "lang": "mr",
+      "key": "step.arghya.instr"
+    },
+    {
+      "resourcePath": "PrebakedText/mr/step_deepdaan_title",
+      "lang": "mr",
+      "key": "step.deepdaan.title"
+    },
+    {
+      "resourcePath": "PrebakedText/mr/step_deepdaan_instr",
+      "lang": "mr",
+      "key": "step.deepdaan.instr"
+    },
+    {
+      "resourcePath": "PrebakedText/mr/step_exit_title",
+      "lang": "mr",
+      "key": "step.exit.title"
+    },
+    {
+      "resourcePath": "PrebakedText/mr/step_exit_instr",
+      "lang": "mr",
+      "key": "step.exit.instr"
+    },
+    {
+      "resourcePath": "PrebakedText/mr/prompt_interact__E",
+      "lang": "mr",
+      "key": "prompt.interact__E"
+    },
+    {
+      "resourcePath": "PrebakedText/mr/prompt_interact__F",
+      "lang": "mr",
+      "key": "prompt.interact__F"
+    },
+    {
+      "resourcePath": "PrebakedText/mr/prompt_interact__X",
+      "lang": "mr",
+      "key": "prompt.interact__X"
+    },
+    {
+      "resourcePath": "PrebakedText/mr/prompt_interact__Y",
+      "lang": "mr",
+      "key": "prompt.interact__Y"
+    },
+    {
+      "resourcePath": "PrebakedText/mr/prompt_interact__Trigger",
+      "lang": "mr",
+      "key": "prompt.interact__Trigger"
+    },
+    {
+      "resourcePath": "PrebakedText/mr/prompt_interact__A",
+      "lang": "mr",
+      "key": "prompt.interact__A"
+    },
+    {
+      "resourcePath": "PrebakedText/mr/prompt_interact__B",
+      "lang": "mr",
+      "key": "prompt.interact__B"
+    },
+    {
+      "resourcePath": "PrebakedText/mr/prompt_interact__Grip",
+      "lang": "mr",
+      "key": "prompt.interact__Grip"
+    },
+    {
+      "resourcePath": "PrebakedText/mr/prompt_hold__E",
+      "lang": "mr",
+      "key": "prompt.hold__E"
+    },
+    {
+      "resourcePath": "PrebakedText/mr/prompt_hold__F",
+      "lang": "mr",
+      "key": "prompt.hold__F"
+    },
+    {
+      "resourcePath": "PrebakedText/mr/prompt_hold__X",
+      "lang": "mr",
+      "key": "prompt.hold__X"
+    },
+    {
+      "resourcePath": "PrebakedText/mr/prompt_hold__Y",
+      "lang": "mr",
+      "key": "prompt.hold__Y"
+    },
+    {
+      "resourcePath": "PrebakedText/mr/prompt_hold__Trigger",
+      "lang": "mr",
+      "key": "prompt.hold__Trigger"
+    },
+    {
+      "resourcePath": "PrebakedText/mr/prompt_hold__A",
+      "lang": "mr",
+      "key": "prompt.hold__A"
+    },
+    {
+      "resourcePath": "PrebakedText/mr/prompt_hold__B",
+      "lang": "mr",
+      "key": "prompt.hold__B"
+    },
+    {
+      "resourcePath": "PrebakedText/mr/prompt_hold__Grip",
+      "lang": "mr",
+      "key": "prompt.hold__Grip"
+    },
+    {
+      "resourcePath": "PrebakedText/mr/prompt_pranam__E",
+      "lang": "mr",
+      "key": "prompt.pranam__E"
+    },
+    {
+      "resourcePath": "PrebakedText/mr/prompt_pranam__F",
+      "lang": "mr",
+      "key": "prompt.pranam__F"
+    },
+    {
+      "resourcePath": "PrebakedText/mr/prompt_pranam__X",
+      "lang": "mr",
+      "key": "prompt.pranam__X"
+    },
+    {
+      "resourcePath": "PrebakedText/mr/prompt_pranam__Y",
+      "lang": "mr",
+      "key": "prompt.pranam__Y"
+    },
+    {
+      "resourcePath": "PrebakedText/mr/prompt_pranam__Trigger",
+      "lang": "mr",
+      "key": "prompt.pranam__Trigger"
+    },
+    {
+      "resourcePath": "PrebakedText/mr/prompt_pranam__A",
+      "lang": "mr",
+      "key": "prompt.pranam__A"
+    },
+    {
+      "resourcePath": "PrebakedText/mr/prompt_pranam__B",
+      "lang": "mr",
+      "key": "prompt.pranam__B"
+    },
+    {
+      "resourcePath": "PrebakedText/mr/prompt_pranam__Grip",
+      "lang": "mr",
+      "key": "prompt.pranam__Grip"
+    },
+    {
+      "resourcePath": "PrebakedText/mr/prompt_sankalp__E",
+      "lang": "mr",
+      "key": "prompt.sankalp__E"
+    },
+    {
+      "resourcePath": "PrebakedText/mr/prompt_sankalp__F",
+      "lang": "mr",
+      "key": "prompt.sankalp__F"
+    },
+    {
+      "resourcePath": "PrebakedText/mr/prompt_sankalp__X",
+      "lang": "mr",
+      "key": "prompt.sankalp__X"
+    },
+    {
+      "resourcePath": "PrebakedText/mr/prompt_sankalp__Y",
+      "lang": "mr",
+      "key": "prompt.sankalp__Y"
+    },
+    {
+      "resourcePath": "PrebakedText/mr/prompt_sankalp__Trigger",
+      "lang": "mr",
+      "key": "prompt.sankalp__Trigger"
+    },
+    {
+      "resourcePath": "PrebakedText/mr/prompt_sankalp__A",
+      "lang": "mr",
+      "key": "prompt.sankalp__A"
+    },
+    {
+      "resourcePath": "PrebakedText/mr/prompt_sankalp__B",
+      "lang": "mr",
+      "key": "prompt.sankalp__B"
+    },
+    {
+      "resourcePath": "PrebakedText/mr/prompt_sankalp__Grip",
+      "lang": "mr",
+      "key": "prompt.sankalp__Grip"
+    },
+    {
+      "resourcePath": "PrebakedText/mr/prompt_touch_water__E",
+      "lang": "mr",
+      "key": "prompt.touch_water__E"
+    },
+    {
+      "resourcePath": "PrebakedText/mr/prompt_touch_water__F",
+      "lang": "mr",
+      "key": "prompt.touch_water__F"
+    },
+    {
+      "resourcePath": "PrebakedText/mr/prompt_touch_water__X",
+      "lang": "mr",
+      "key": "prompt.touch_water__X"
+    },
+    {
+      "resourcePath": "PrebakedText/mr/prompt_touch_water__Y",
+      "lang": "mr",
+      "key": "prompt.touch_water__Y"
+    },
+    {
+      "resourcePath": "PrebakedText/mr/prompt_touch_water__Trigger",
+      "lang": "mr",
+      "key": "prompt.touch_water__Trigger"
+    },
+    {
+      "resourcePath": "PrebakedText/mr/prompt_touch_water__A",
+      "lang": "mr",
+      "key": "prompt.touch_water__A"
+    },
+    {
+      "resourcePath": "PrebakedText/mr/prompt_touch_water__B",
+      "lang": "mr",
+      "key": "prompt.touch_water__B"
+    },
+    {
+      "resourcePath": "PrebakedText/mr/prompt_touch_water__Grip",
+      "lang": "mr",
+      "key": "prompt.touch_water__Grip"
+    },
+    {
+      "resourcePath": "PrebakedText/mr/prompt_arghya__E",
+      "lang": "mr",
+      "key": "prompt.arghya__E"
+    },
+    {
+      "resourcePath": "PrebakedText/mr/prompt_arghya__F",
+      "lang": "mr",
+      "key": "prompt.arghya__F"
+    },
+    {
+      "resourcePath": "PrebakedText/mr/prompt_arghya__X",
+      "lang": "mr",
+      "key": "prompt.arghya__X"
+    },
+    {
+      "resourcePath": "PrebakedText/mr/prompt_arghya__Y",
+      "lang": "mr",
+      "key": "prompt.arghya__Y"
+    },
+    {
+      "resourcePath": "PrebakedText/mr/prompt_arghya__Trigger",
+      "lang": "mr",
+      "key": "prompt.arghya__Trigger"
+    },
+    {
+      "resourcePath": "PrebakedText/mr/prompt_arghya__A",
+      "lang": "mr",
+      "key": "prompt.arghya__A"
+    },
+    {
+      "resourcePath": "PrebakedText/mr/prompt_arghya__B",
+      "lang": "mr",
+      "key": "prompt.arghya__B"
+    },
+    {
+      "resourcePath": "PrebakedText/mr/prompt_arghya__Grip",
+      "lang": "mr",
+      "key": "prompt.arghya__Grip"
+    },
+    {
+      "resourcePath": "PrebakedText/mr/prompt_deepdaan__E",
+      "lang": "mr",
+      "key": "prompt.deepdaan__E"
+    },
+    {
+      "resourcePath": "PrebakedText/mr/prompt_deepdaan__F",
+      "lang": "mr",
+      "key": "prompt.deepdaan__F"
+    },
+    {
+      "resourcePath": "PrebakedText/mr/prompt_deepdaan__X",
+      "lang": "mr",
+      "key": "prompt.deepdaan__X"
+    },
+    {
+      "resourcePath": "PrebakedText/mr/prompt_deepdaan__Y",
+      "lang": "mr",
+      "key": "prompt.deepdaan__Y"
+    },
+    {
+      "resourcePath": "PrebakedText/mr/prompt_deepdaan__Trigger",
+      "lang": "mr",
+      "key": "prompt.deepdaan__Trigger"
+    },
+    {
+      "resourcePath": "PrebakedText/mr/prompt_deepdaan__A",
+      "lang": "mr",
+      "key": "prompt.deepdaan__A"
+    },
+    {
+      "resourcePath": "PrebakedText/mr/prompt_deepdaan__B",
+      "lang": "mr",
+      "key": "prompt.deepdaan__B"
+    },
+    {
+      "resourcePath": "PrebakedText/mr/prompt_deepdaan__Grip",
+      "lang": "mr",
+      "key": "prompt.deepdaan__Grip"
+    },
+    {
+      "resourcePath": "PrebakedText/mr/prompt_sandbox_test__E",
+      "lang": "mr",
+      "key": "prompt.sandbox_test__E"
+    },
+    {
+      "resourcePath": "PrebakedText/mr/prompt_sandbox_test__F",
+      "lang": "mr",
+      "key": "prompt.sandbox_test__F"
+    },
+    {
+      "resourcePath": "PrebakedText/mr/prompt_sandbox_test__X",
+      "lang": "mr",
+      "key": "prompt.sandbox_test__X"
+    },
+    {
+      "resourcePath": "PrebakedText/mr/prompt_sandbox_test__Y",
+      "lang": "mr",
+      "key": "prompt.sandbox_test__Y"
+    },
+    {
+      "resourcePath": "PrebakedText/mr/prompt_sandbox_test__Trigger",
+      "lang": "mr",
+      "key": "prompt.sandbox_test__Trigger"
+    },
+    {
+      "resourcePath": "PrebakedText/mr/prompt_sandbox_test__A",
+      "lang": "mr",
+      "key": "prompt.sandbox_test__A"
+    },
+    {
+      "resourcePath": "PrebakedText/mr/prompt_sandbox_test__B",
+      "lang": "mr",
+      "key": "prompt.sandbox_test__B"
+    },
+    {
+      "resourcePath": "PrebakedText/mr/prompt_sandbox_test__Grip",
+      "lang": "mr",
+      "key": "prompt.sandbox_test__Grip"
+    },
+    {
+      "resourcePath": "PrebakedText/mr/prompt_dip__E",
+      "lang": "mr",
+      "key": "prompt.dip__E"
+    },
+    {
+      "resourcePath": "PrebakedText/mr/prompt_dip__F",
+      "lang": "mr",
+      "key": "prompt.dip__F"
+    },
+    {
+      "resourcePath": "PrebakedText/mr/prompt_dip__X",
+      "lang": "mr",
+      "key": "prompt.dip__X"
+    },
+    {
+      "resourcePath": "PrebakedText/mr/prompt_dip__Y",
+      "lang": "mr",
+      "key": "prompt.dip__Y"
+    },
+    {
+      "resourcePath": "PrebakedText/mr/prompt_dip__Trigger",
+      "lang": "mr",
+      "key": "prompt.dip__Trigger"
+    },
+    {
+      "resourcePath": "PrebakedText/mr/prompt_dip__A",
+      "lang": "mr",
+      "key": "prompt.dip__A"
+    },
+    {
+      "resourcePath": "PrebakedText/mr/prompt_dip__B",
+      "lang": "mr",
+      "key": "prompt.dip__B"
+    },
+    {
+      "resourcePath": "PrebakedText/mr/prompt_dip__Grip",
+      "lang": "mr",
+      "key": "prompt.dip__Grip"
+    },
+    {
+      "resourcePath": "PrebakedText/mr/prompt_dip_too_shallow",
+      "lang": "mr",
+      "key": "prompt.dip_too_shallow"
+    },
+    {
+      "resourcePath": "PrebakedText/mr/prompt_arghya_face_east",
+      "lang": "mr",
+      "key": "prompt.arghya_face_east"
+    },
+    {
+      "resourcePath": "PrebakedText/mr/mantra_snan_meaning",
+      "lang": "mr",
+      "key": "mantra.snan.meaning"
+    },
+    {
+      "resourcePath": "PrebakedText/mr/mantra_play",
+      "lang": "mr",
+      "key": "mantra.play"
+    },
+    {
+      "resourcePath": "PrebakedText/mr/mantra_music_play",
+      "lang": "mr",
+      "key": "mantra.music_play"
+    },
+    {
+      "resourcePath": "PrebakedText/mr/mantra_music_pause",
+      "lang": "mr",
+      "key": "mantra.music_pause"
+    },
+    {
+      "resourcePath": "PrebakedText/mr/controls_scheme_kbm",
+      "lang": "mr",
+      "key": "controls.scheme.kbm"
+    },
+    {
+      "resourcePath": "PrebakedText/mr/controls_scheme_gamepad",
+      "lang": "mr",
+      "key": "controls.scheme.gamepad"
+    },
+    {
+      "resourcePath": "PrebakedText/mr/controls_scheme_xr",
+      "lang": "mr",
+      "key": "controls.scheme.xr"
+    },
+    {
+      "resourcePath": "PrebakedText/mr/controls_body_kbm",
+      "lang": "mr",
+      "key": "controls.body.kbm"
+    },
+    {
+      "resourcePath": "PrebakedText/mr/controls_body_gamepad",
+      "lang": "mr",
+      "key": "controls.body.gamepad"
+    },
+    {
+      "resourcePath": "PrebakedText/mr/controls_body_xr",
+      "lang": "mr",
+      "key": "controls.body.xr"
+    },
+    {
+      "resourcePath": "PrebakedText/mr/sandbox_title",
+      "lang": "mr",
+      "key": "sandbox.title"
+    },
+    {
+      "resourcePath": "PrebakedText/mr/sandbox_controls_hint",
+      "lang": "mr",
+      "key": "sandbox.controls_hint"
+    },
+    {
+      "resourcePath": "PrebakedText/mr/sandbox_gate0_title",
+      "lang": "mr",
+      "key": "sandbox.gate0_title"
+    },
+    {
+      "resourcePath": "PrebakedText/mr/sandbox_toggle_renderer",
+      "lang": "mr",
+      "key": "sandbox.toggle_renderer"
+    },
+    {
+      "resourcePath": "PrebakedText/mr/sandbox_interact_done",
+      "lang": "mr",
+      "key": "sandbox.interact_done"
+    },
+    {
+      "resourcePath": "PrebakedText/mr/outro_title",
+      "lang": "mr",
+      "key": "outro.title"
+    },
+    {
+      "resourcePath": "PrebakedText/mr/outro_dips__0",
+      "lang": "mr",
+      "key": "outro.dips__0"
+    },
+    {
+      "resourcePath": "PrebakedText/mr/outro_dips__1",
+      "lang": "mr",
+      "key": "outro.dips__1"
+    },
+    {
+      "resourcePath": "PrebakedText/mr/outro_dips__2",
+      "lang": "mr",
+      "key": "outro.dips__2"
+    },
+    {
+      "resourcePath": "PrebakedText/mr/outro_dips__3",
+      "lang": "mr",
+      "key": "outro.dips__3"
+    },
+    {
+      "resourcePath": "PrebakedText/mr/outro_dips__4",
+      "lang": "mr",
+      "key": "outro.dips__4"
+    },
+    {
+      "resourcePath": "PrebakedText/mr/outro_dips__5",
+      "lang": "mr",
+      "key": "outro.dips__5"
+    },
+    {
+      "resourcePath": "PrebakedText/mr/outro_dips__6",
+      "lang": "mr",
+      "key": "outro.dips__6"
+    },
+    {
+      "resourcePath": "PrebakedText/mr/outro_dips__7",
+      "lang": "mr",
+      "key": "outro.dips__7"
+    },
+    {
+      "resourcePath": "PrebakedText/mr/outro_card1_title",
+      "lang": "mr",
+      "key": "outro.card1.title"
+    },
+    {
+      "resourcePath": "PrebakedText/mr/outro_card1_body",
+      "lang": "mr",
+      "key": "outro.card1.body"
+    },
+    {
+      "resourcePath": "PrebakedText/mr/outro_card2_title",
+      "lang": "mr",
+      "key": "outro.card2.title"
+    },
+    {
+      "resourcePath": "PrebakedText/mr/outro_card2_body",
+      "lang": "mr",
+      "key": "outro.card2.body"
+    },
+    {
+      "resourcePath": "PrebakedText/mr/outro_card3_title",
+      "lang": "mr",
+      "key": "outro.card3.title"
+    },
+    {
+      "resourcePath": "PrebakedText/mr/outro_card3_body",
+      "lang": "mr",
+      "key": "outro.card3.body"
+    },
+    {
+      "resourcePath": "PrebakedText/mr/outro_prev",
+      "lang": "mr",
+      "key": "outro.prev"
+    },
+    {
+      "resourcePath": "PrebakedText/mr/outro_next",
+      "lang": "mr",
+      "key": "outro.next"
+    },
+    {
+      "resourcePath": "PrebakedText/mr/vo_river_welcome",
+      "lang": "mr",
+      "key": "vo.river_welcome"
+    },
+    {
+      "resourcePath": "PrebakedText/mr/vo_arrival",
+      "lang": "mr",
+      "key": "vo.arrival"
+    },
+    {
+      "resourcePath": "PrebakedText/mr/vo_pranam",
+      "lang": "mr",
+      "key": "vo.pranam"
+    },
+    {
+      "resourcePath": "PrebakedText/mr/vo_sankalp",
+      "lang": "mr",
+      "key": "vo.sankalp"
+    },
+    {
+      "resourcePath": "PrebakedText/mr/vo_enter",
+      "lang": "mr",
+      "key": "vo.enter"
+    },
+    {
+      "resourcePath": "PrebakedText/mr/vo_sprinkle",
+      "lang": "mr",
+      "key": "vo.sprinkle"
+    },
+    {
+      "resourcePath": "PrebakedText/mr/vo_mantra",
+      "lang": "mr",
+      "key": "vo.mantra"
+    },
+    {
+      "resourcePath": "PrebakedText/mr/vo_dips",
+      "lang": "mr",
+      "key": "vo.dips"
+    },
+    {
+      "resourcePath": "PrebakedText/mr/vo_dips_complete",
+      "lang": "mr",
+      "key": "vo.dips_complete"
+    },
+    {
+      "resourcePath": "PrebakedText/mr/vo_arghya",
+      "lang": "mr",
+      "key": "vo.arghya"
+    },
+    {
+      "resourcePath": "PrebakedText/mr/vo_deepdaan",
+      "lang": "mr",
+      "key": "vo.deepdaan"
+    },
+    {
+      "resourcePath": "PrebakedText/mr/vo_exit",
+      "lang": "mr",
+      "key": "vo.exit"
+    },
+    {
+      "resourcePath": "PrebakedText/mr/legal_disclaimer",
+      "lang": "mr",
+      "key": "legal.disclaimer"
+    },
+    {
+      "resourcePath": "PrebakedText/mr/snan_water",
+      "lang": "mr",
+      "key": "snan.water"
+    },
+    {
+      "resourcePath": "PrebakedText/mr/snan_dipVr",
+      "lang": "mr",
+      "key": "snan.dipVr"
+    },
+    {
+      "resourcePath": "PrebakedText/mr/snan_dipFlat",
+      "lang": "mr",
+      "key": "snan.dipFlat"
+    },
+    {
+      "resourcePath": "PrebakedText/mr/snan_table",
+      "lang": "mr",
+      "key": "snan.table"
+    },
+    {
+      "resourcePath": "PrebakedText/mr/snan_grabVr",
+      "lang": "mr",
+      "key": "snan.grabVr"
+    },
+    {
+      "resourcePath": "PrebakedText/mr/snan_grabFlat",
+      "lang": "mr",
+      "key": "snan.grabFlat"
+    },
+    {
+      "resourcePath": "PrebakedText/mr/snan_dropVr",
+      "lang": "mr",
+      "key": "snan.dropVr"
+    },
+    {
+      "resourcePath": "PrebakedText/mr/snan_dropFlat",
+      "lang": "mr",
+      "key": "snan.dropFlat"
+    },
+    {
+      "resourcePath": "PrebakedText/mr/snan_carry",
+      "lang": "mr",
+      "key": "snan.carry"
+    },
+    {
+      "resourcePath": "PrebakedText/mr/snan_offered",
+      "lang": "mr",
+      "key": "snan.offered"
+    },
+    {
+      "resourcePath": "PrebakedText/mr/snan_deeper",
+      "lang": "mr",
+      "key": "snan.deeper"
+    },
+    {
+      "resourcePath": "PrebakedText/mr/snan_mantra_details",
+      "lang": "mr",
+      "key": "snan.mantra_details"
+    },
+    {
+      "resourcePath": "PrebakedText/mr/snan_controls_desktop",
+      "lang": "mr",
+      "key": "snan.controls.desktop"
+    },
+    {
+      "resourcePath": "PrebakedText/mr/snan_chant",
+      "lang": "mr",
+      "key": "snan.chant"
+    },
+    {
+      "resourcePath": "PrebakedText/mr/snan_history",
+      "lang": "mr",
+      "key": "snan.history"
+    }
+  ]
+}

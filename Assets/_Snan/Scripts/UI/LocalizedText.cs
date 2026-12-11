@@ -137,7 +137,8 @@ namespace Snan.UI
                 lookupKey = localizationKey + "__" + _arg0 + "_" + _arg1;
             }
 
-            if (backend == TextBackend.Prebaked && prebakedRenderer != null)
+            bool needsShaping = HasDevanagari(resolved);
+            if ((backend == TextBackend.Prebaked || needsShaping) && prebakedRenderer != null)
             {
                 prebakedRenderer.SetText(lookupKey, resolved, language);
             }
@@ -153,6 +154,13 @@ namespace Snan.UI
                     tmpRenderer.SetText(lookupKey, resolved, language);
                 }
             }
+        }
+
+        private static bool HasDevanagari(string text)
+        {
+            foreach (char character in text)
+                if (character >= '\u0900' && character <= '\u097f') return true;
+            return false;
         }
 
         /// <summary>

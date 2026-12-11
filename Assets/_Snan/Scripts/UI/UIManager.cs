@@ -60,6 +60,7 @@ namespace Snan.UI
 
         /// <summary>Gets the stack depth (for verification and tests).</summary>
         public int StackDepth => _screenStack.Count;
+        public bool KeepDesktopCursorVisible { get; set; }
 
         /// <summary>Gets the assigned <see cref="HudController"/>.</summary>
         public HudController Hud => hudController;
@@ -771,7 +772,9 @@ namespace Snan.UI
             {
                 input.SetGameplayInputEnabled(true);
                 bool isXr = PlatformInfo.IsXRActive || (Services.TryGet(out IRigSwitcherService rig) && rig.IsXRRigActive);
-                input.SetCursorLockRequested(!isXr);
+                bool visible = Services.TryGet(out IUIService service) &&
+                    service is UIManager manager && manager.KeepDesktopCursorVisible;
+                input.SetCursorLockRequested(!isXr && !visible);
             }
         }
     }
