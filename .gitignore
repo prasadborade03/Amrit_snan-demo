@@ -67,6 +67,9 @@ crashlytics-build.properties
 *.blend1
 *.blend2
 
+# Local archive of assets removed from the Unity project
+/LocalAssetArchive/
+
 # Python tool caches (Tools/PrebakeText)
 __pycache__/
 *.py[cod]
